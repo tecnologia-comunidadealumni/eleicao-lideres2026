@@ -1,28 +1,24 @@
-/* =======================================================
-   1. IMPORTAR FUENTE POPPINS (Desde Google Fonts)
-   ======================================================= */
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
 
-/* =======================================================
-   ESTILOS GERAIS & VARIÁVEIS (CSS)
-   ======================================================= */
+
 
 :root {
-    /* --- TIPOGRAFÍA (Definida aquí para cambiar fácil) --- */
+    
     --font-main: 'Poppins', sans-serif;
 
-    /* Cores da Marca */
-    --color-purple: #4c1d95;  /* Roxo Profundo */
+    
+    --color-purple: #4c1d95;  
     --color-purple-light: #6d28d9;
-    --color-green: #a3e635;   /* Verde Neon */
+    --color-green: #a3e635;   
     --color-yellow: #fdbb27; 
     --color-green-hover: #bef264;
-    --color-dark: #111827;    /* Fundo Escuro */
+    --color-dark: #111827;    
     --color-gray-light: #f9fafb;
     --color-text-main: #1f2937;
     --color-text-muted: #6b7280;
 
-    /* Cores de Apoio (Cards) */
+    
     --color-blue-bg: #eff6ff;
     --color-blue-border: #bfdbfe;
     --color-blue-text: #1e40af;
@@ -34,7 +30,8 @@
     --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
-/* Reset Básico */
+
+
 * {
     margin: 0;
     padding: 0;
@@ -42,7 +39,7 @@
 }
 
 body {
-    /* AQUI APLICAMOS POPPINS VIA VARIÁVEL */
+    
     font-family: var(--font-main);
     color: var(--color-text-main);
     background-color: #fff;
@@ -58,9 +55,7 @@ ul {
     list-style: none;
 }
 
-/* =======================================================
-   LAYOUT & UTILITÁRIOS
-   ======================================================= */
+
 
 .container {
     max-width: 1200px;
@@ -82,15 +77,13 @@ ul {
 
 .center-text { text-align: center; }
 
-/* Grid Responsivo */
+
 .grid-2-col, .grid-3-col {
     display: grid;
     gap: 30px;
 }
 
-/* =======================================================
-   COMPONENTES (BOTÕES, BADGES)
-   ======================================================= */
+
 
 .btn {
     display: inline-block;
@@ -99,7 +92,7 @@ ul {
     font-weight: 800;
     transition: transform 0.2s, box-shadow 0.2s;
     cursor: pointer;
-    border: none; /* Reset para botón */
+    border: none; 
     font-size: 1rem;
 }
 
@@ -134,15 +127,13 @@ ul {
     margin-bottom: 20px;
 }
 
-/* =======================================================
-   SEÇÃO 1: HERO (Capa)
-   ======================================================= */
+
 
 .hero-section {
     background-color: var(--color-purple);
     color: white;
     position: relative;
-    padding: 100px 0 150px; /* Extra padding no final para a onda */
+    padding: 100px 0 150px; 
     text-align: center;
     overflow: hidden;
 }
@@ -199,12 +190,10 @@ ul {
 .wave-divider svg {
     width: 100%;
     height: 50px;
-    fill: #fff; /* Cor do fundo da próxima seção */
+    fill: #fff; 
 }
 
-/* =======================================================
-   SEÇÃO 2: PERFIL
-   ======================================================= */
+
    
 .title-purple { color: var(--color-purple); }
 .icon-gold { color: #eab308; margin-right: 10px; }
@@ -218,7 +207,7 @@ ul {
     box-shadow: var(--shadow-lg);
     border: 1px solid #f3f4f6;
     display: flex;
-    flex-direction: column; /* Mobile first */
+    flex-direction: column; 
     align-items: center;
     padding: 65px;
     gap: 30px;
@@ -255,9 +244,7 @@ ul {
     border-radius: 0 10px 10px 0;
 }
 
-/* =======================================================
-   SEÇÃO 3: CARDS (Diretoria & Coordenação)
-   ======================================================= */
+
 
 .category-title {
     color: var(--color-purple);
@@ -269,7 +256,7 @@ ul {
 }
 
 .card {
-    background: white; /* Asegurar fondo blanco */
+    background: white; 
     border-radius: 15px;
     padding: 25px;
     position: relative;
@@ -279,7 +266,7 @@ ul {
 
 .hover-lift:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
 
-/* Variações de Cores dos Cards */
+
 .card-blue { background-color: var(--color-blue-bg); border-color: var(--color-blue-border); }
 .card-purple { background-color: #f3e8ff; border-color: #d8b4fe; }
 .card-pink { background-color: #fce7f3; border-color: #fbcfe8; }
@@ -368,9 +355,7 @@ ul {
 }
 .mission { color: #9a3412; font-weight: bold; margin: 10px 0; }
 
-/* =======================================================
-   SEÇÃO 4: PROCESSO (Steps)
-   ======================================================= */
+
 
 .process-steps {
     display: grid;
@@ -417,9 +402,7 @@ ul {
     margin-top: 15px;
 }
 
-/* =======================================================
-   SEÇÃO 5: FAQ (Acordeão)
-   ======================================================= */
+
 
 .faq-container { display: flex; flex-direction: column; gap: 15px; }
 
@@ -437,7 +420,7 @@ ul {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    list-style: none; /* Remove marcador padrão */
+    list-style: none; 
 }
 
 .faq-item summary::-webkit-details-marker { display: none; }
@@ -457,9 +440,7 @@ ul {
 .border-purple { border-left-color: var(--color-purple); }
 .border-yellow { border-left-color: #eab308; }
 
-/* =======================================================
-   SEÇÃO 6: BENEFÍCIOS
-   ======================================================= */
+
 
 .benefit-card {
     background: white;
@@ -470,16 +451,14 @@ ul {
 }
 .benefit-card:hover { transform: translateY(-5px); }
 
-/* =======================================================
-   SEÇÃO 7: TABELA CRONOGRAMA
-   ======================================================= */
+
 
 .table-wrapper { overflow-x: auto; box-shadow: var(--shadow-lg); border-radius: 10px; }
 
 .schedule-table {
     width: 100%;
     border-collapse: collapse;
-    min-width: 600px; /* Evita quebra no mobile */
+    min-width: 600px; 
 }
 
 .schedule-table th {
@@ -494,9 +473,7 @@ ul {
 .date { font-weight: bold; color: var(--color-purple); }
 .event { font-weight: 600; }
 
-/* =======================================================
-   SEÇÃO 8: DEPOIMENTOS & FOOTER
-   ======================================================= */
+
 
 .testimonial-card {
     background: #1f2937;
@@ -542,23 +519,18 @@ ul {
 
 .footer-brand { color: #9ca3af; font-weight: bold; text-transform: uppercase; margin-bottom: 10px; }
 
-/* =======================================================
-   RESPONSIVIDADE (MEDIA QUERIES)
-   Documentação: Ajustes para Tablet e Desktop
-   ======================================================= */
-
 @media (min-width: 768px) {
-    /* Fontes maiores no desktop */
+    
     .hero-title { font-size: 4rem; }
     
-    /* Grid de 2 colunas */
+    
     .grid-2-col { grid-template-columns: 1fr 1fr; }
     
-    /* Perfil lado a lado */
+    
     .profile-card { flex-direction: row; text-align: left; }
-    .quote-box { border-left: 4px solid var(--color-yellow); } /* Reset da borda */
+    .quote-box { border-left: 4px solid var(--color-yellow); } 
 
-    /* Processo (Steps) na horizontal */
+    
     .process-steps { grid-template-columns: 1fr 1fr 1fr; }
     .connector-line {
         position: absolute;
@@ -568,7 +540,7 @@ ul {
 }
 
 @media (min-width: 1024px) {
-    /* Grid de 3 colunas */
+    
     .grid-3-col { grid-template-columns: repeat(3, 1fr); }
 }
 
@@ -604,3 +576,240 @@ ul {
     }
 }
 
+.timeline-section {
+    padding: 80px 0;
+    background-color: var(--color-gray-light);
+}
+
+.timeline-wrapper {
+    position: relative;
+    max-width: 700px;
+    margin: 50px auto 0;
+    padding-left: 60px;
+}
+
+.timeline-wrapper::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #e5e7eb;
+    border-radius: 3px;
+}
+
+.timeline-progress-line {
+    position: absolute;
+    left: 20px;
+    top: 0;
+    width: 3px;
+    height: 0;
+    background: linear-gradient(to bottom, var(--color-purple), #a855f7, var(--color-green));
+    border-radius: 3px;
+    z-index: 0;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -48px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--color-purple);
+    border: 3px solid white;
+    box-shadow: 0 0 0 3px var(--color-purple);
+    z-index: 1;
+    transition: transform 0.3s;
+}
+
+.timeline-item.past .timeline-dot {
+    background: #16a34a;
+    box-shadow: 0 0 0 3px #16a34a;
+}
+
+.timeline-item.current .timeline-dot {
+    background: #eab308;
+    box-shadow: 0 0 0 3px #eab308;
+    animation: pulse-dot 1.5s infinite;
+}
+
+.timeline-item.future .timeline-dot {
+    background: #9ca3af;
+    box-shadow: 0 0 0 3px #9ca3af;
+}
+
+.timeline-item:hover .timeline-dot {
+    transform: translateY(-50%) scale(1.3);
+}
+
+@keyframes pulse-dot {
+    0%, 100% { box-shadow: 0 0 0 3px #eab308; }
+    50%       { box-shadow: 0 0 0 7px rgba(234, 179, 8, 0.3); }
+}
+
+.timeline-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 20px 25px;
+    border-radius: 16px;
+    box-shadow: var(--shadow-md);
+    border-left: 5px solid var(--color-purple);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: default;
+}
+
+.timeline-card:hover {
+    transform: translateX(6px);
+    box-shadow: var(--shadow-lg);
+}
+
+.timeline-item.past .timeline-card {
+    border-left-color: #16a34a;
+    background: #f0fdf4;
+}
+
+.timeline-item.current .timeline-card {
+    border-left-color: #eab308;
+    background: #fefce8;
+}
+
+.timeline-item.future .timeline-card {
+    border-left-color: #d1d5db;
+    background: #f9fafb;
+}
+
+.tl-date-badge {
+    background: var(--color-purple);
+    color: white;
+    border-radius: 12px;
+    padding: 12px 14px;
+    text-align: center;
+    min-width: 72px;
+    flex-shrink: 0;
+}
+
+.timeline-item.past    .tl-date-badge { background: #16a34a; }
+.timeline-item.current .tl-date-badge { background: #ca8a04; }
+.timeline-item.future  .tl-date-badge { background: #9ca3af; }
+
+.tl-date-badge .day {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.tl-date-badge .month {
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    opacity: 0.85;
+}
+
+.tl-content { flex: 1; }
+
+.tl-content h4 {
+    margin-bottom: 3px;
+    color: var(--color-purple);
+    font-size: 1rem;
+}
+
+.timeline-item.past    .tl-content h4 { color: #15803d; }
+.timeline-item.current .tl-content h4 { color: #92400e; }
+.timeline-item.future  .tl-content h4 { color: #6b7280; }
+
+.tl-content p {
+    font-size: 0.87rem;
+    color: var(--color-text-muted);
+}
+
+.tl-status {
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.tl-status-done {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #86efac;
+}
+
+.tl-status-active {
+    background: #fef9c3;
+    color: #92400e;
+    border: 1px solid #fde047;
+    animation: pulse-badge 2s infinite;
+}
+
+.tl-status-upcoming {
+    background: #f3f4f6;
+    color: #6b7280;
+    border: 1px solid #e5e7eb;
+}
+
+@keyframes pulse-badge {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.7; }
+}
+
+@media (max-width: 600px) {
+    .timeline-wrapper {
+        padding-left: 40px;
+    }
+
+    .timeline-wrapper::before,
+    .timeline-progress-line {
+        left: 12px;
+    }
+
+    .timeline-dot {
+        left: -32px;
+        width: 14px;
+        height: 14px;
+    }
+
+    .timeline-card {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 14px 16px;
+    }
+
+    .tl-date-badge {
+        min-width: 58px;
+        padding: 8px 10px;
+    }
+
+    .tl-date-badge .day {
+        font-size: 1.05rem;
+    }
+
+    .tl-content h4 {
+        font-size: 0.9rem;
+    }
+
+    .tl-content p {
+        font-size: 0.8rem;
+    }
+
+    .tl-status {
+        font-size: 0.68rem;
+        padding: 3px 8px;
+    }
+}
